@@ -1,0 +1,1 @@
+// UserRegistry contract placeholder
